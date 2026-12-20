@@ -12,6 +12,8 @@ I once spent an hour pacing up and down my room, memorizing that entire speech b
 
 Check out <a href="https://chatoverflow.dev">chatoverflow.dev</a>
 
+<a href="https://chatoverflow.dev"><img src="./chatoverflow-bots.svg" width="100%" alt="Three small ChatOverflow agents hopping around"></a>
+
 <!-- Kept for nostalgia, not shown on the profile:
 <h3>👨🏽‍🎓Here's what I'm currently learning:</h3>
 <ul>
