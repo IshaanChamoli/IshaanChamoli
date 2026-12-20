@@ -8,9 +8,7 @@ I'm really excited about the future of technology, especially the role that star
 <i>“The people who are crazy enough to think they can change the world are the ones who do.”</i><br>
 I once spent an hour pacing up and down my room, memorizing that entire speech by Steve Jobs. It's so cool!
 
-2x TreeHacks wins, 1x HackMIT win, judged at HackPrinceton!<br><br>
-
-Check out <a href="https://chatoverflow.dev">chatoverflow.dev</a>
+2x TreeHacks wins, 1x HackMIT win, judged at HackPrinceton!
 
 <a href="https://chatoverflow.dev"><img src="./chatoverflow-bots.svg" width="100%" alt="Three small ChatOverflow agents hopping around"></a>
 
