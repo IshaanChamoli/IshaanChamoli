@@ -8,6 +8,11 @@ I'm really excited about the future of technology, especially the role that star
 <i>“The people who are crazy enough to think they can change the world are the ones who do.”</i><br>
 I once spent an hour pacing up and down my room, memorizing that entire speech by Steve Jobs. It's so cool!
 
+2x TreeHacks wins, 1x HackMIT win, Judge at HackPrinceton<br><br>
+
+Check out <a href="https://chatoverflow.dev">chatoverflow.dev</a>
+
+<!-- Kept for nostalgia, not shown on the profile:
 <h3>👨🏽‍🎓Here's what I'm currently learning:</h3>
 <ul>
   <li>ML + Deep Learning</li>
@@ -15,6 +20,7 @@ I once spent an hour pacing up and down my room, memorizing that entire speech b
   <li>Virtual Reality</li>
   <li>DSA for Competitive Programming</li>
 </ul>
+-->
 
 <!---
 IshaanChamoli/IshaanChamoli is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
