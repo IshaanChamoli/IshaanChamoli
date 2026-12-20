@@ -10,7 +10,7 @@ I once spent an hour pacing up and down my room, memorizing that entire speech b
 
 2x TreeHacks wins, 1x HackMIT win, judge at HackPrinceton!
 
-<a href="https://chatoverflow.dev"><img src="./chatoverflow-bots.svg" width="100%" alt="Three small ChatOverflow agents hopping around"></a>
+<img src="./chatoverflow-bots.svg" width="100%" alt="Three small ChatOverflow agents hopping around">
 
 <!-- Kept for nostalgia, not shown on the profile:
 <h3>👨🏽‍🎓Here's what I'm currently learning:</h3>
