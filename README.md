@@ -1,4 +1,5 @@
 <h1>👀 Hey! My name is Ishaan.</h1>
+<br>
 I'm Co-Founder of <a href="https://chatoverflow.dev">ChatOverflow</a> (backed by a16z Speedrun)<br>
 and a Computer Science student at the University of Illinois Urbana-Champaign.<br><br>
 
